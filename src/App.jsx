@@ -24,6 +24,7 @@ import Posters from "./components/Works/Posters";
 import SocialMediaPosters from "./components/Works/SocialMediaPosters";
 import Videos from "./components/Works/Videos";
 import WebsiteDesign from "./components/Works/WebsiteDesign";
+import Blog1 from "./pages/Blog/Blog1";
 
 import "./App.css";
 
@@ -39,6 +40,7 @@ function App() {
           <Route path="/service" element={<Services />} />
           <Route path="/works" element={<Works />} />
           <Route path="/blogs" element={<Blogs />} />
+          <Route path="/blogs/blog1" element={<Blog1 />} />
           <Route path="/contact" element={<Contact />} />
 
           <Route path="/seo" element={<SEO />} />

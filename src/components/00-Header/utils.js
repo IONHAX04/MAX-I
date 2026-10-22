@@ -116,10 +116,10 @@ export const Menus = [
     ],
     gridCols: 3,
   },
-  // {
-  //   name: "Blogs",
-  //   route: "/blogs",
-  // },
+{
+  name: "Blog",
+  route: "/blogs",
+},
   {
     name: "Contact Us",
     route: "/contact",
