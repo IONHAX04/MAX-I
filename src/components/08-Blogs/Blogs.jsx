@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import blog1Image1 from "../../assets/blogImages/blog1-image1.png";
 import blog2Image1 from "../../assets/blogImages/blog2-image1.png";
 import blog3Image1 from "../../assets/blogImages/blog3-image1.png";
+import blog4Image1 from "../../assets/blogImages/blog4-image1.png";
+import blog5Image1 from "../../assets/blogImages/blog5-image1.png";
 
 import "../../pages/Blog/Blogs.css";
 
@@ -82,8 +84,61 @@ to="/blogs/how-ai-is-transforming-digital-marketing-in-2026"
 
     <p className="blog-card-description">
       Discover how AI is transforming digital marketing through smarter
-      SEO, personalised campaigns, automation, analytics and AI powered
+      SEO, personalized campaigns, automation, analytics and AI powered
       advertising.
+    </p>
+
+    <span className="blog-card-link">Read More →</span>
+  </div>
+</Link>
+
+{/* Blog 4 */}
+<Link
+  to="/blogs/ppc-services-in-salem"
+  className="blog-card blog-card-4"
+>
+  <img
+    src={blog4Image1}
+    alt="PPC Services in Salem"
+    className="blog-card-image"
+  />
+
+  <div className="blog-card-content">
+    <h2 className="blog-card-title">
+      PPC Services in Salem: Accelerate Your Business Growth
+    </h2>
+
+    <p className="blog-card-description">
+      Explore how PPC advertising helps businesses in Salem
+      reach targeted customers, generate quality leads and
+      improve advertising performance.
+    </p>
+
+    <span className="blog-card-link">Read More →</span>
+  </div>
+</Link>
+
+{/* Blog 5 - Healthcare Digital Marketing */}
+<Link
+  to="/blogs/digital-marketing-agency-for-healthcare"
+  className="blog-card"
+>
+  <img
+    src={blog5Image1}
+    alt="Digital Marketing Agency for Healthcare"
+    className="blog-card-image"
+  />
+
+  <div className="blog-card-content">
+    <h2 className="blog-card-title">
+      Digital Marketing Agency for Healthcare: How to Grow Your Hospital, Clinic or Healthcare Business Online
+    </h2>
+
+    <p className="blog-card-description">
+      Discover how healthcare businesses can improve online
+      visibility, build patient trust and generate enquiries
+      through SEO, website development, social media and
+      digital marketing.
     </p>
 
     <span className="blog-card-link">Read More →</span>
