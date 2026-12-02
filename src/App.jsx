@@ -27,6 +27,8 @@ import WebsiteDesign from "./components/Works/WebsiteDesign";
 import Blog1 from "./pages/Blog/Blog1";
 import Blog2 from "./pages/Blog/Blog2";
 import Blog3 from "./pages/Blog/Blog3";
+import Blog4 from "./pages/Blog/Blog4";
+import Blog5 from "./pages/Blog/Blog5";
 
 import "./App.css";
 
@@ -50,6 +52,14 @@ function App() {
 <Route
   path="/blogs/how-ai-is-transforming-digital-marketing-in-2026"
   element={<Blog3 />}
+/>
+<Route
+  path="/blogs/ppc-services-in-salem"
+  element={<Blog4 />}
+/>
+<Route
+  path="/blogs/digital-marketing-agency-for-healthcare"
+  element={<Blog5 />}
 />
           <Route path="/contact" element={<Contact />} />
 
