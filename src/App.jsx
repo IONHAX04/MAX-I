@@ -24,6 +24,9 @@ import Posters from "./components/Works/Posters";
 import SocialMediaPosters from "./components/Works/SocialMediaPosters";
 import Videos from "./components/Works/Videos";
 import WebsiteDesign from "./components/Works/WebsiteDesign";
+import Blog1 from "./pages/Blog/Blog1";
+import Blog2 from "./pages/Blog/Blog2";
+import Blog3 from "./pages/Blog/Blog3";
 
 import "./App.css";
 
@@ -39,6 +42,15 @@ function App() {
           <Route path="/service" element={<Services />} />
           <Route path="/works" element={<Works />} />
           <Route path="/blogs" element={<Blogs />} />
+          <Route path="/blogs/how-to-choose-the-right-digital-marketing-agency-for-your-business" element={<Blog1 />} />
+          <Route
+  path="/blogs/digital-transformation-strategies-for-small-and-medium-businesses"
+  element={<Blog2 />}
+/>
+<Route
+  path="/blogs/how-ai-is-transforming-digital-marketing-in-2026"
+  element={<Blog3 />}
+/>
           <Route path="/contact" element={<Contact />} />
 
           <Route path="/seo" element={<SEO />} />
